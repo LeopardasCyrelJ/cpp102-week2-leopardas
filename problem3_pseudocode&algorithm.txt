@@ -1,0 +1,17 @@
+Step 1: Start.
+Step 2: Ask the user to enter a number. Store it as number.
+Step 3: Check if number is greater than or equal to 0.
+Step 4: If yes, display "Positive".
+Step 5: If no, display "Negative".
+Step 6: End.
+
+Pseudocode
+
+START
+INPUT number
+IF number >= 0 THEN
+DISPLAY "Positive"
+ELSE
+DISPLAY "Negative"
+END IF
+END
